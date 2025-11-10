@@ -15,3 +15,4 @@ Need to pre-configure extraction schema
 # watercrawl
 https://watercrawl.dev/
 - [in dify marketplace](https://marketplace.dify.ai/plugins/watercrawl/watercrawl_datasource)
+- [source in github](https://github.com/watercrawl/watercrawl)
