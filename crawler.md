@@ -16,3 +16,8 @@ Need to pre-configure extraction schema
 https://watercrawl.dev/
 - [in dify marketplace](https://marketplace.dify.ai/plugins/watercrawl/watercrawl_datasource)
 - [source in github](https://github.com/watercrawl/watercrawl)
+
+pricing
+- free tier
+  - 100 pages daily
+  - 1000 pages monthly
