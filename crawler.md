@@ -19,5 +19,6 @@ https://watercrawl.dev/
 
 pricing
 - free tier
-  - 100 pages daily
+  - 100 pages daily 
+    - limit dify datasource `Maximum pages to crawl` up to 100
   - 1000 pages monthly
