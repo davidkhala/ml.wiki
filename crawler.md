@@ -22,5 +22,5 @@ pricing
   - 100 pages daily 
   - 1000 pages monthly
   - dify datasource node limit
-    - Maximum crawl depth=2
+    - Maximum crawl depth=2. mandatory. if unset, no pages will be found
     - Maximum pages to crawl=10. if unset, default to 1
