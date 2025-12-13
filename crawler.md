@@ -11,8 +11,8 @@ pricing
 schemaless
 
 # Firecrawl
-Need to pre-configure extraction schema
 - in dify marketplace
+- depends on public supabase service
 
 # watercrawl
 https://watercrawl.dev/
