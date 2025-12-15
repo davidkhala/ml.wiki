@@ -11,3 +11,5 @@ Welcome to the machine learning wiki!
 # conventional computing and analytical AI
 - aka. traditional AI
 
+# Ref
+[Big Book of machine learning use cases](https://www.databricks.com/sites/default/files/2025-09/2025-09-eb-big-book-of-machine-learning-3rd-ed.pdf) -- Databricks
