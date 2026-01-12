@@ -1,3 +1,4 @@
+> a flexible, high‑performance serving system for machine learning models
 scalable deployment of model
 - Unified interface to manage all deployed models
   - Dashboards
@@ -11,5 +12,10 @@ scalable deployment of model
 - HADR
 - Model Registry
 
-# AI Model Inference
-The REST API of model
+# Vendor
+TensorFlow Serving (2017)
+KServe (2019)
+MLflow Model Serving (2019)
+Seldon Core (2018)
+TorchServe (2020)
+
