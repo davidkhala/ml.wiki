@@ -9,6 +9,7 @@ Welcome to the machine learning wiki!
 
 
 # conventional computing and analytical AI
+> 通常，运行机器学习部分的代码比前面整理数据的代码短得多
 - aka. traditional AI
 
 # Ref
