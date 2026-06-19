@@ -17,6 +17,6 @@ scalable deployment of model
 - KServe (2019)
 - MLflow Model Serving (2019)
   - [wiki](https://github.com/davidkhala/databricks-common/wiki/mlflow)
-Seldon Core (2018)
-TorchServe (2020)
+- Seldon Core (2018)
+- TorchServe (2020)
 
