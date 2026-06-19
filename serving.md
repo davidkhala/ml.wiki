@@ -13,9 +13,10 @@ scalable deployment of model
 - Model Registry
 
 # Vendor
-TensorFlow Serving (2017)
-KServe (2019)
-MLflow Model Serving (2019)
+- TensorFlow Serving (2017)
+- KServe (2019)
+- MLflow Model Serving (2019)
+  - [wiki](https://github.com/davidkhala/databricks-common/wiki/mlflow)
 Seldon Core (2018)
 TorchServe (2020)
 
