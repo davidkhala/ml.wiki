@@ -8,4 +8,4 @@ classic
 - [home](https://tesseractocr.org/)
 - [source](https://github.com/tesseract-ocr/tesseract)
 - foundation of
-  - Presidio `presidio_image_redactor`
+  - Presidio python package `presidio_image_redactor`
